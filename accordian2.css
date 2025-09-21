@@ -1,0 +1,25 @@
+
+.accordion-item:first-of-type .accordion-button {
+    color:red;
+    background-color:white;
+}
+.accordion-button:not(.collapsed){
+   color:black;
+}
+.accordion-button{
+    border-radius: 20px ;
+}
+
+.accordion-button::after {
+    
+    background-image: url(image2/pic11.png)!important
+}
+.accordion-button:not(.collapsed)::after {
+    background-image: url(image2/pic10.png)!important;
+}
+
+.accordion-button::after {
+    
+   background-image: url(image2/pic11.png)!important;
+}
+    
